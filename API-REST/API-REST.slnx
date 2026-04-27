@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="API.Domain/API.Domain.csproj" />
+    <Project Path="API.Repository/API.Repository.csproj" />
+    <Project Path="API.Service/API.Service.csproj" />
+    <Project Path="REST/API.REST.csproj" />
+  </Folder>
+</Solution>
